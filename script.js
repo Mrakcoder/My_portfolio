@@ -1,5 +1,5 @@
 /* ===== EDIT HERE ===== */
-const HERO={wide:"media/hero-landscape.mp4",tall:"media/hero-portrait.mp4"};
+const HERO={wide:"media/hero-landscape.mp4",tall:"media/theory of trust teaser.mp4"};
 const CONTACT={Email:"",LinkedIn:"",YouTube:"",Portfolio:""}; // Email: address. Others: full https:// link
 const ANIMATIONS=[ // shape: "wide" (16:9) or "tall" (9:16). First three show on Home.
 {title:"Project one",info:"Cinematic car reveal",shape:"wide",src:"media/anim-1.mp4",poster:"media/anim-1.jpg"},

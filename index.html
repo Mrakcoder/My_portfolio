@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aakash Kumar | Automotive CGI Artist</title>
+<meta name="claude:search" content="Portfolio site for Aakash Kumar, automotive CGI artist. Visitors browse animations and still renders in a dark, cinematic, black, silver and electric-blue design with a full-screen video hero and fullscreen viewer.">
+<meta name="description" content="Aakash Kumar, automotive CGI artist and 3D animation creator. Blender renders, car animations and cinematic visual storytelling.">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="#home">AAKASH KUMAR</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#animations">Animations</a><a href="#images">Images</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<div id="view-home">
+<section class="hero" id="home">
+<div class="stage" aria-hidden="true"><div class="floor"></div><div class="streak"></div><video id="heroVideo" muted loop playsinline preload="metadata"></video></div>
+<div class="shade"></div>
+<div class="hero-copy">
+<h1>AAKASH<br>KUMAR</h1>
+<p class="role">AUTOMOTIVE CGI ARTIST</p>
+<p class="tag">NEVER MEANT FOR ORDINARY.</p>
+<a class="btn" href="#works">EXPLORE MY WORKS</a>
+<button class="btn" id="pause" hidden>Pause video</button>
+</div>
+</section>
+<section class="wrap" id="works"><h2>MY WORKS</h2><div class="work" id="featured"></div></section>
+<section class="wrap" id="about"><h2>ABOUT</h2><p class="lead">I’m an independent 3D artist passionate about automotive design, visual storytelling, CGI and animation.</p></section>
+<section class="wrap skills" id="skills"><h2>SKILLS</h2>
+<div><h3>Blender</h3><p>3D modelling, texturing, lighting, rendering and animation.</p></div>
+<div><h3>DaVinci Resolve</h3><p>Video editing and post-production.</p></div>
+<div><h3>AI-assisted workflows</h3><p>AI tools as part of the creative process.</p></div>
+<div><h3>Visual storytelling</h3><p>Cinematic sequences that give a machine a sense of presence.</p></div>
+</section>
+<section class="wrap" id="contact"><h2>LET’S BUILD SOMETHING</h2><p>Open to internships, collaborations and professional enquiries.</p><div class="links" id="links"></div></section>
+</div>
+<section class="wrap page" id="view-animations" hidden><h2>ANIMATIONS</h2>
+<div class="filters" id="filters" aria-label="Filter by format"><button data-f="all" aria-pressed="true">All</button><button data-f="wide" aria-pressed="false">16:9</button><button data-f="tall" aria-pressed="false">9:16</button></div>
+<div class="work" id="animations-list"></div></section>
+<section class="wrap page" id="view-images" hidden><h2>IMAGES</h2><div class="masonry" id="images-list"></div></section>
+</main>
+<footer>Aakash Kumar, Automotive CGI Artist. Never meant for ordinary.</footer>
+
+<dialog id="box" aria-label="Project viewer"><div id="media"></div><h3 id="boxTitle"></h3><p id="boxInfo"></p><div class="bar filters"><button id="prev">Previous</button><button id="close">Close</button><button id="next">Next</button></div></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>

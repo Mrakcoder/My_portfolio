@@ -3,10 +3,10 @@ const HERO={wide:"media/hero-landscape.mp4",tall:"media/theory of trust teaser.m
 const CONTACT={Email:"",LinkedIn:"",YouTube:"",Portfolio:""}; // Email: address. Others: full https:// link
 const ANIMATIONS=[ // shape: "wide" (16:9) or "tall" (9:16). First three show on Home.
 {title:"Project one",info:"Cinematic car reveal",shape:"wide",src:"media/anim-1.mp4",poster:"media/mercedes car 2.png"},
-{title:"Project two",info:"Vertical motion edit",shape:"tall",src:"media/anim-2.mp4",poster:"media/anim-2.jpg"},
-{title:"Project three",info:"Lighting and camera study",shape:"wide",src:"media/anim-3.mp4",poster:"media/anim-3.jpg"}];
+{title:"Project two",info:"Vertical motion edit",shape:"tall",src:"media/anim-2.mp4",poster:"media/mercedes car 1.png"},
+{title:"Project three",info:"Lighting and camera study",shape:"wide",src:"media/anim-3.mp4",poster:"media/mercedes car inter.png"}];
 const IMAGES=[ // shape: "wide", "tall" or "square"
-{title:"Studio still",info:"Automotive render",shape:"wide",src:"media/image-1.jpg"},
+{title:"Studio still",info:"Automotive render",shape:"wide",src:"media/mercedes car 2.png"},
 {title:"Detail study",info:"Materials and lighting",shape:"tall",src:"media/image-2.jpg"},
 {title:"Environment",info:"Scene design",shape:"square",src:"media/image-3.jpg"},
 {title:"Night drive",info:"Lighting experiment",shape:"wide",src:"media/image-4.jpg"},

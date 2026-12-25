@@ -7,9 +7,9 @@ const ANIMATIONS=[ // shape: "wide" (16:9) or "tall" (9:16). First three show on
 {title:"Project three",info:"Lighting and camera study",shape:"wide",src:"media/anim-3.mp4",poster:"media/mercedes car inter.png"}];
 const IMAGES=[ // shape: "wide", "tall" or "square"
 {title:"Studio still",info:"Automotive render",shape:"wide",src:"mercedes car 2.png"},
-{title:"Detail study",info:"Materials and lighting",shape:"tall",src:"media/image-2.jpg"},
-{title:"Environment",info:"Scene design",shape:"square",src:"media/image-3.jpg"},
-{title:"Night drive",info:"Lighting experiment",shape:"wide",src:"media/image-4.jpg"},
+{title:"Detail study",info:"Materials and lighting",shape:"tall",src:"mercedes car 1.png"},
+{title:"Environment",info:"Scene design",shape:"square",src:"mercedes car inter.png"},
+{title:"Night drive",info:"Lighting experiment",shape:"wide",src:"maybach forest.png"},
 {title:"Artwork",info:"Digital art",shape:"square",src:"media/image-5.jpg"}];
 /* ===================== */
 const $=s=>document.querySelector(s),el=(t,p={})=>Object.assign(document.createElement(t),p);

@@ -1,6 +1,6 @@
 /* ===== EDIT HERE ===== */
 const HERO={wide:"media/hero-landscape.mp4",tall:"theory of trust teaser.mp4"};
-const CONTACT={Email:"",LinkedIn:"",YouTube:"www.youtube.com/@I.MSkyOfficial",Portfolio:""}; // Email: address. Others: full https:// link
+const CONTACT={Email:"akbest592005@gmail.com",YouTube:"www.youtube.com/@I.MSkyOfficial"}; // Email: address. Others: full https:// link
 const ANIMATIONS=[ // shape: "wide" (16:9) or "tall" (9:16). First three show on Home.
 {title:"Project one",info:"Spaceship Reveal",shape:"wide",src:"theory of trust teaser.mp4",poster:"ak-05-1.png"},
 {title:"Project two",info:"BMW car Chase",shape:"tall",src:"media/anim-2.mp4",poster:"media/mercedes car 1.png"},

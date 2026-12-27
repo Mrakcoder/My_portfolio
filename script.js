@@ -11,7 +11,7 @@ const IMAGES=[ // shape: "wide", "tall" or "square"
 {title:"Detail study",info:"Materials and lighting",shape:"tall",src:"mercedes car 1.png"},
 {title:"Car Interior",info:"Scene design",shape:"square",src:"mercedes car inter.png"},
 {title:"Morning Maybach",info:"Lighting experiment",shape:"wide",src:"maybach forest.png"},
-{title:"Artwork",info:"The Studio Audi",shape:"wide",src:"audi.png"}]
+{title:"Artwork",info:"The Studio Audi",shape:"square",src:"audi.png"}]
 /* ===================== */
 const $=s=>document.querySelector(s),el=(t,p={})=>Object.assign(document.createElement(t),p);
 const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;

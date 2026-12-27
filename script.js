@@ -1,5 +1,8 @@
 /* ===== EDIT HERE ===== */
-const HERO={wide:"media/hero-landscape.mp4",tall:"car_portfolio.mp4"};
+const HERO={
+  wide:"car_portfolio.mp4",
+  tall:"car_portfolio.mp4"
+};
 const CONTACT={Email:"akbest592005@gmail.com",YouTube:"http://www.youtube.com/@I.MSkyOfficial"}; // Email: address. Others: full https:// link
 //ANIMATIONS WORK
 const ANIMATIONS=[ // shape: "wide" (16:9) or "tall" (9:16). First three show on Home.

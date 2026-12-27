@@ -7,7 +7,7 @@ const CONTACT={Email:"akbest592005@gmail.com",YouTube:"http://www.youtube.com/@I
 //ANIMATIONS WORK
 const ANIMATIONS=[ // shape: "wide" (16:9) or "tall" (9:16). First three show on Home.
 {title:"Project one",info:"Spaceship Reveal",shape:"wide",src:"theory of trust teaser.mp4",poster:"ak-05-1.png"},
-{title:"Project two",info:"BMW car Chase",shape:"tall",src:"No WAy.mp4",poster:"ebe2b3b1-2d02-40b7-b0cf-b3f1862d1fe6.png"},
+{title:"Project two",info:"BMW car Chase",shape:"tall",src:"No WAy.mp4",poster:"my car.png"},
 {title:"Project three",info:"Cineamtic Mercedes Night",shape:"wide",src:"car_portfolio.mp4",poster:"mercedes car 2.png"}];
 const IMAGES=[ // shape: "wide", "tall" or "square"
 {title:"Studio still",info:"Automotive render",shape:"wide",src:"mercedes car 2.png"},
